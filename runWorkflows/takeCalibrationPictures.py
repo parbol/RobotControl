@@ -31,7 +31,7 @@ if __name__ == "__main__":
     
     # Initialize Robot
     etlcontroller = ETLController(options.device, options.bauds, robotCamera, robot3D, False)
-    etlcontroller.camera.set_exposure(0.030)
+    etlcontroller.camera.set_exposure(0.070)
     
     # TODO - Define glue plate points position
     # Corner 0,0
@@ -105,7 +105,7 @@ if __name__ == "__main__":
                     position_j1j2j3j4 = etlcontroller.getPositionJ1J2J3_deg()
                     x, y, z, rz = position_xyzrz
                     j1, j2, j3, j4 = position_j1j2j3j4
-                    etlcontroller.camera.changeFileName(f"Calibration_29-10-26/picture_col_{i_col}_row{i_row}_iteration{iteration}_X_{x:.3f}Y_{y:.3f}Z_{z:.3f}RZ_{rz:.3f}J1_{j1:.3f}J2_{j2:.3f}J3_{j3:.3f}J4_{j4:.3f}.png")
+                    etlcontroller.camera.changeFileName(f"Calibration_19-11-26/picture_col_{i_col}_row{i_row}_iteration{iteration}_X_{x:.3f}Y_{y:.3f}Z_{z:.3f}RZ_{rz:.3f}J1_{j1:.3f}J2_{j2:.3f}J3_{j3:.3f}J4_{j4:.3f}.png")
                     etlcontroller.camera.takePic()
     
     etlcontroller.exit()
