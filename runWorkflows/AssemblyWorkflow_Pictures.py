@@ -270,7 +270,7 @@ def TakePicFiducialMarks_ETROC(modules_to_perform_assembly, etlcontroller, fiduc
     # Take pic ETROCs
     for i_module in modules_to_perform_assembly:
         # for i_etroc in ["A", "B", "C", "D"]:
-        for i_etroc in ["A"]:
+        for i_etroc in ["A", "B"]:
         # for i_etroc in ["A", "C"]:
             corners = []
             print("*"*20)
